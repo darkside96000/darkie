@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About - Darkie Fashions</title>
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      background: #0d0d0d;
+      color: white;
+    }
+    .navbar {
+      padding: 1rem 2rem;
+    }
+    .logo {
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: #c900ff;
+    }
+    .nav-link {
+      color: #fff !important;
+      font-weight: 600;
+    }
+    footer {
+      background: #0a0a0a;
+      text-align: center;
+      padding: 1rem;
+      color: #777;
+      margin-top: 3rem;
+    }
+    .hero-section {
+      padding: 5rem 1rem;
+      text-align: center;
+      background: linear-gradient(135deg, #0d0d0d, #1a001f);
+    }
+    .hero-section h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: #c900ff;
+      margin-bottom: 1rem;
+    }
+    .hero-section p {
+      font-size: 1.1rem;
+      color: #ccc;
+      max-width: 700px;
+      margin: auto;
+    }
+    .about-img {
+      width: 300px;
+      margin-top: 2rem;
+      border-radius: 1rem;
+      box-shadow: 0 0 25px #c900ff80;
+    }
+    @media (max-width: 768px) {
+      .hero-section h1 {
+        font-size: 2rem;
+      }
+      .about-img {
+        width: 220px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand logo" href="index.html">Darkie Fashions</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ABOUT HERO -->
+  <section class="hero-section">
+    <h1>About Darkie Fashions</h1>
+    <p>
+      Darkie Fashions was born to redefine streetwear with a monster‑inspired twist.
+      We blend bold art, premium fabrics, and fearless style for folks who want
+      to stand out—not blend in. Our mission is to empower self‑expression
+      through fashion that looks as powerful as you feel.
+    </p>
+    <img
+      src="https://media.istockphoto.com/id/1465781894/photo/cool-girl-on-a-black-background.webp?a=1&b=1&s=612x612&w=0&k=20&c=C_Y349KGcJnAjj85VwJw7Wb-yqMXEXTe2QnR4mKGB0E="
+      alt="About illustration"
+      class="about-img"
+    />
+  </section>
+
+  <footer>
+    © 2025 Darkie Fashions | All Rights Reserved
+  </footer>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+  ></script>
+</body>
+</html>
